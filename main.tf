@@ -34,3 +34,15 @@ resource "aws_instance" "my_instance" {
     Name = "userX"
   }
 }
+resource "aws_instance" "web_server" {
+
+  # AMI (Amazon Machine Image) - Amazon Linux 2023 for us-west-1
+  ami = "ami-067ec7f9e54a67559"
+
+  instance_type = "t3.micro"
+
+  tags = {
+    Name = "userX"
+    Lab = "lab6"
+  }
+}
